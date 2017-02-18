@@ -31,3 +31,41 @@ def get_projects_and_hours():
 - you'll see the alfred window showing up
 <img width="591" alt="screen shot 2017-02-18 at 6 40 19 am" src="https://cloud.githubusercontent.com/assets/774379/23090349/2248d80c-f5a5-11e6-9fd0-b3ea7fdd85fa.png">
 - open a terminal window and run the command `nc 127.0.0.1 4444` (❗ **note: as soon as click any part of the screen, the alfred window will disappear.. which is a problem with our current implementation, we should fix it**)
+- as soon as you run the command u'll get somethign like this
+
+```
+> /Users/abbood/Dropbox/Alfred/Alfred.alfredpreferences/workflows/user.workflow.B0A73475-E69F-45F9-AC1D-36769C0627DF/log_hours.py(45)get_projects_and_hours()
+-> return colNum, sheetTitle, result.get('values',[])[0], result.get('values',[])[colNum+1]
+(Pdb)
+```
+- this is the pdb prompt.. take a look at this [cheat sheet](http://blog.jasonmeridth.com/assets/images/pdb_cheatsheet.png) to see what commands you can use
+- in the above example suppose i wanted to know the value of the variable colNum, i simply type the following on the pdb CLI:
+```
+(Pdb) pp colNum
+5
+```
+- from the CLI you can see a list of commands by typing help:
+
+```
+
+Documented commands (type help <topic>):
+========================================
+EOF    bt         cont      enable  jump  pp       run      unt
+a      c          continue  exit    l     q        s        until
+alias  cl         d         h       list  quit     step     up
+args   clear      debug     help    n     r        tbreak   w
+b      commands   disable   ignore  next  restart  u        whatis
+break  condition  down      j       p     return   unalias  where
+
+Miscellaneous help topics:
+==========================
+exec  pdb
+
+Undocumented commands:
+======================
+retval  rv
+```
+- to go to next line, hit `c`
+- this will return the regular command prompt, b/c u didn't have a breakpoint after that.
+
+that's it!
