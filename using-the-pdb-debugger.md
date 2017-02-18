@@ -30,4 +30,4 @@ def get_projects_and_hours():
 - run logger by hitting the hot key (currently <kbd>⌥</kbd><kbd>⌘</kbd><kbd>L</kbd>)
 - you'll see the alfred window showing up
 <img width="591" alt="screen shot 2017-02-18 at 6 40 19 am" src="https://cloud.githubusercontent.com/assets/774379/23090349/2248d80c-f5a5-11e6-9fd0-b3ea7fdd85fa.png">
-- open a terminal window and run the command `nc 127.0.0.1 4444` (‼️️ **note: as soon as click any part of the screen, the alfred window will disappear.. which is a problem with our current implementation, we should fix it)
+- open a terminal window and run the command `nc 127.0.0.1 4444` (‼️️ **note: as soon as click any part of the screen, the alfred window will disappear.. which is a problem with our current implementation, we should fix it**)
