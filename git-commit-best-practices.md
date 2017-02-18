@@ -13,7 +13,9 @@ In the image below you will see and example of the right way of doing things and
 (JP:)
 
 Here's a summary of the accepted standards, as I've been able to determine:
-- The first line should be a summary, 50 characters long or less.  There should be **no period** at the end.  It should not include JIRA tags.
+- The first line should be a summary, 50 characters long or less.  There should be **no period** at the end.  It should not include JIRA tags. vi helps you with this:
+
+![1 vim 2017-02-18 06-22-38](https://cloud.githubusercontent.com/assets/774379/23090273/bfe86c06-f5a2-11e6-83c9-e9b6e0a64a59.png)
 - The first line needs to briefly explain both **what** the commit does, and **why** it does it.
 - The second line should be blank.
 - After the second line, you can provide as much discussion as you like, wrapped to 72-column-wide paragraphs with blank lines separating the paragraphs.
@@ -27,5 +29,5 @@ http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html
 This document explains how to use the tool integration:
 https://confluence.atlassian.com/display/FISHEYE/Using+smart+commits
 
-![1 vim 2017-02-18 06-22-38](https://cloud.githubusercontent.com/assets/774379/23090273/bfe86c06-f5a2-11e6-83c9-e9b6e0a64a59.png)
+
  
