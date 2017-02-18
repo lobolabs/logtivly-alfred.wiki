@@ -26,3 +26,6 @@ http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html
  
 This document explains how to use the tool integration:
 https://confluence.atlassian.com/display/FISHEYE/Using+smart+commits
+
+![1 vim 2017-02-18 06-22-38](https://cloud.githubusercontent.com/assets/774379/23090273/bfe86c06-f5a2-11e6-83c9-e9b6e0a64a59.png)
+ 
