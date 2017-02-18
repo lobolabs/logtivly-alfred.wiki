@@ -9,6 +9,24 @@ we are using pdb (see [this PR](https://github.com/lobolabs/productivity_scripts
 ```
  rpdb.set_trace()
 ``` 
+so for example:
+
+```
+def get_projects_and_hours():
+    service, spreadsheetId = credentials.get_service_and_spreadsheetId()
+    sheetTitle, colNum = get_sheet_title_and_column(service, spreadsheetId)
+    projectCells = 'B16:H19'
+    initialProjectCellIndex = 16
+    rangeName = "%s!%s" % (sheetTitle, projectCells)
+    result = service.spreadsheets().values().get(
+        spreadsheetId=spreadsheetId, range=rangeName, majorDimension='COLUMNS').execute()
+
+    rpdb.set_trace()
+
+    return colNum, sheetTitle, result.get('values',[])[0], result.get('values',[])[colNum+1]
+```
+
+
 - first run logger by hitting the hot key (currently <kbd>⌥</kbd><kbd>⌘</kbd><kbd>L</kbd>_
 - you'll see the alfred window showing up
 <img width="591" alt="screen shot 2017-02-18 at 6 40 19 am" src="https://cloud.githubusercontent.com/assets/774379/23090349/2248d80c-f5a5-11e6-9fd0-b3ea7fdd85fa.png">
