@@ -75,12 +75,37 @@ that's it!
 this happens to me when i hit the `c` command (to continue) and i got multiple break points.. the debugger simply hangs on the terminal, so i quit the debugger, then run it again to continue debugging
 
 ```
+abbood@Abdullahs-MacBook-Pro-2:~/dev/productivity_scripts/logtivly$ debug
+> /Users/abbood/Dropbox/Alfred/Alfred.alfredpreferences/workflows/user.workflow.B0A73475-E69F-45F9-AC1D-36769C0627DF/log_hours.py(31)get_sheet_title_and_column()
+-> if cellDate.date() == datetime.date.today():
+(Pdb) help c
+c(ont(inue))
+Continue execution, only stop when a breakpoint is encountered.
+(Pdb) pp sheetTitle
+u'Feb w1'
+(Pdb) l
+ 26  	        for row in values:
+ 27  	            for column in row:
+ 28  	                dateStr = "%s %s" % (column, datetime.date.today().year)
+ 29  	                cellDate = datetime.datetime.strptime(dateStr, '%b %d %Y')
+ 30  	                rpdb.set_trace()
+ 31  ->	                if cellDate.date() == datetime.date.today():
+ 32  	                    rpdb.set_trace()
+ 33  	                    return sheetTitle, colNum
+ 34
+ 35  	                colNum +=1
+ 36  	        rpdb.set_trace()
+(Pdb) pp column
+u'Jan 30'
+(Pdb) c
+
+
 
 
 q
 d
 ^C
-abbood@Abdullahs-MacBook-Pro-2:~/dev/productivity_scripts/logtivly$ nc 127.0.0.1 4444
+abbood@Abdullahs-MacBook-Pro-2:~/dev/productivity_scripts/logtivly$ debug
 > /Users/abbood/Dropbox/Alfred/Alfred.alfredpreferences/workflows/user.workflow.B0A73475-E69F-45F9-AC1D-36769C0627DF/log_hours.py(30)get_sheet_title_and_column()
 -> rpdb.set_trace()
 (Pdb) l
@@ -99,4 +124,5 @@ abbood@Abdullahs-MacBook-Pro-2:~/dev/productivity_scripts/logtivly$ nc 127.0.0.1
 datetime.datetime(2017, 1, 31, 0, 0)
 (Pdb) pp column
 u'Jan 31'
+(Pdb)
 ```
